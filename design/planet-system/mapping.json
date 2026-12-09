@@ -1,0 +1,1527 @@
+{
+ "fitLevels": {
+  "theme": "贴切",
+  "weak": "勉强",
+  "cap": "凑容量"
+ },
+ "visibility": {
+  "full": "可见",
+  "part": "部分可见",
+  "none": "不可见"
+ },
+ "subjects": {
+  "math": {
+   "zh": "数学",
+   "planet": "saturn",
+   "planetZh": "土星",
+   "reason": "光环是太阳系里最显眼的几何图形。知识点最多的学科，配辨识度最高的行星。",
+   "knowledgePoints": 117
+  },
+  "english": {
+   "zh": "英语",
+   "planet": "earth",
+   "planetZh": "地球",
+   "reason": "学生最熟悉的一颗行星，配日常用得最多的外语。",
+   "knowledgePoints": 83
+  },
+  "physics": {
+   "zh": "物理",
+   "planet": "jupiter",
+   "planetZh": "木星",
+   "reason": "太阳系里质量最大的行星，引力最强，对应力学。",
+   "knowledgePoints": 35
+  },
+  "german": {
+   "zh": "德语",
+   "planet": "mars",
+   "planetZh": "火星",
+   "reason": "地球的近邻。锈红色和另外三颗一眼能分开。这一项主要是为了配色区分，主题关联弱。",
+   "knowledgePoints": 52
+  }
+ },
+ "sun": {
+  "role": "总进度"
+ },
+ "clusters": [
+  {
+   "subject": "math",
+   "skyRegionZh": "数与运算",
+   "topics": [
+    "zahlen",
+    "brueche",
+    "prozentrechnung"
+   ]
+  },
+  {
+   "subject": "math",
+   "skyRegionZh": "几何",
+   "topics": [
+    "geometrie",
+    "groessen"
+   ]
+  },
+  {
+   "subject": "math",
+   "skyRegionZh": "方程与代数",
+   "topics": [
+    "gleichungen"
+   ]
+  },
+  {
+   "subject": "math",
+   "skyRegionZh": "数据与概率",
+   "topics": [
+    "daten"
+   ]
+  },
+  {
+   "subject": "english",
+   "skyRegionZh": "发音与语法",
+   "topics": [
+    "englisch-laute",
+    "englisch-woerter",
+    "englisch-verben",
+    "englisch-saetze"
+   ]
+  },
+  {
+   "subject": "english",
+   "skyRegionZh": "我与日常",
+   "topics": [
+    "englisch-ich",
+    "englisch-alltag",
+    "englisch-essen",
+    "englisch-gesundheit"
+   ]
+  },
+  {
+   "subject": "english",
+   "skyRegionZh": "学校、休闲与旅行",
+   "topics": [
+    "englisch-schule",
+    "englisch-freizeit",
+    "englisch-unterwegs"
+   ]
+  },
+  {
+   "subject": "english",
+   "skyRegionZh": "自然与世界",
+   "topics": [
+    "englisch-natur",
+    "englisch-gesellschaft",
+    "englisch-kommunizieren"
+   ]
+  },
+  {
+   "subject": "physics",
+   "skyRegionZh": "力学与热学",
+   "topics": [
+    "physik-praxis",
+    "physik-mechanik",
+    "physik-waerme"
+   ]
+  },
+  {
+   "subject": "physics",
+   "skyRegionZh": "电与磁",
+   "topics": [
+    "physik-elektrizitaet"
+   ]
+  },
+  {
+   "subject": "physics",
+   "skyRegionZh": "光、声与近代物理",
+   "topics": [
+    "physik-optik-akustik",
+    "physik-modern"
+   ]
+  },
+  {
+   "subject": "german",
+   "skyRegionZh": "词与词形",
+   "topics": [
+    "deutsch-woerter",
+    "deutsch-formen"
+   ]
+  },
+  {
+   "subject": "german",
+   "skyRegionZh": "句子与正字法",
+   "topics": [
+    "deutsch-saetze",
+    "deutsch-rechtschreibung"
+   ]
+  },
+  {
+   "subject": "german",
+   "skyRegionZh": "阅读与文学",
+   "topics": [
+    "deutsch-texte",
+    "deutsch-literatur"
+   ]
+  },
+  {
+   "subject": "german",
+   "skyRegionZh": "词汇与语言",
+   "topics": [
+    "deutsch-wortschatz",
+    "deutsch-sprache"
+   ]
+  }
+ ],
+ "topics": {
+  "zahlen": {
+   "subject": "math",
+   "cluster": "数与运算",
+   "de": "Zahlen und Rechnen",
+   "zh": "数与运算",
+   "knowledgePoints": 28,
+   "constellation": "Ori",
+   "constellationZh": "猎户座",
+   "fit": "weak",
+   "reason": "冬夜最好认的星座，留给最基础的主题。多出的知识点用界内暗星。",
+   "visibleAt47N": "full",
+   "lineStarCount": 23,
+   "borrowedCount": 5,
+   "starOrder": [
+    29038,
+    27913,
+    28716,
+    29426,
+    28614,
+    27989,
+    25336,
+    25930,
+    26311,
+    26727,
+    27366,
+    25281,
+    24436,
+    26207,
+    22845,
+    22957,
+    23607,
+    24010,
+    22509,
+    22449,
+    22549,
+    22797,
+    23123
+   ],
+   "borrowedStars": [
+    {
+     "hip": 26241,
+     "mag": 2.75,
+     "zh": "伐三"
+    },
+    {
+     "hip": 24674,
+     "mag": 3.59,
+     "zh": ""
+    },
+    {
+     "hip": 26549,
+     "mag": 3.77,
+     "zh": ""
+    },
+    {
+     "hip": 26366,
+     "mag": 4.09,
+     "zh": ""
+    },
+    {
+     "hip": 25247,
+     "mag": 4.13,
+     "zh": ""
+    }
+   ]
+  },
+  "brueche": {
+   "subject": "math",
+   "cluster": "数与运算",
+   "de": "Brüche",
+   "zh": "分数",
+   "knowledgePoints": 5,
+   "constellation": "Cas",
+   "constellationZh": "仙后座",
+   "fit": "cap",
+   "reason": "W 形正好 5 颗连线星，一星一个知识点。在瑞士全年可见。",
+   "visibleAt47N": "full",
+   "lineStarCount": 5,
+   "borrowedCount": 0,
+   "starOrder": [
+    8886,
+    6686,
+    4427,
+    3179,
+    746
+   ],
+   "borrowedStars": []
+  },
+  "prozentrechnung": {
+   "subject": "math",
+   "cluster": "数与运算",
+   "de": "Prozent- und Verhältnisrechnung",
+   "zh": "百分数与比例",
+   "knowledgePoints": 4,
+   "constellation": "Ari",
+   "constellationZh": "白羊座",
+   "fit": "cap",
+   "reason": "4 颗连线星正好够用。黄道星座，容易找到。",
+   "visibleAt47N": "full",
+   "lineStarCount": 4,
+   "borrowedCount": 0,
+   "starOrder": [
+    13209,
+    9884,
+    8903,
+    8832
+   ],
+   "borrowedStars": []
+  },
+  "geometrie": {
+   "subject": "math",
+   "cluster": "几何",
+   "de": "Geometrie",
+   "zh": "几何",
+   "knowledgePoints": 33,
+   "constellation": "UMa",
+   "constellationZh": "大熊座",
+   "fit": "theme",
+   "reason": "北斗七星是它的一部分。斗口两星的连线延长出去能找到北极星，本身就是一次几何作图。",
+   "visibleAt47N": "full",
+   "lineStarCount": 20,
+   "borrowedCount": 13,
+   "starOrder": [
+    67301,
+    65378,
+    62956,
+    59774,
+    54061,
+    53910,
+    58001,
+    57399,
+    54539,
+    50801,
+    50372,
+    55219,
+    55203,
+    48319,
+    41704,
+    46733,
+    48402,
+    46853,
+    44127,
+    44471
+   ],
+   "borrowedStars": [
+    {
+     "hip": 44248,
+     "mag": 3.96,
+     "zh": ""
+    },
+    {
+     "hip": 65477,
+     "mag": 3.99,
+     "zh": "辅"
+    },
+    {
+     "hip": 44901,
+     "mag": 4.46,
+     "zh": "文昌五"
+    },
+    {
+     "hip": 47006,
+     "mag": 4.47,
+     "zh": ""
+    },
+    {
+     "hip": 46977,
+     "mag": 4.54,
+     "zh": ""
+    },
+    {
+     "hip": 42527,
+     "mag": 4.59,
+     "zh": ""
+    },
+    {
+     "hip": 66738,
+     "mag": 4.63,
+     "zh": ""
+    },
+    {
+     "hip": 53295,
+     "mag": 4.66,
+     "zh": ""
+    },
+    {
+     "hip": 45075,
+     "mag": 4.67,
+     "zh": ""
+    },
+    {
+     "hip": 44390,
+     "mag": 4.74,
+     "zh": ""
+    },
+    {
+     "hip": 55266,
+     "mag": 4.76,
+     "zh": ""
+    },
+    {
+     "hip": 45038,
+     "mag": 4.8,
+     "zh": ""
+    },
+    {
+     "hip": 45493,
+     "mag": 4.8,
+     "zh": ""
+    }
+   ]
+  },
+  "groessen": {
+   "subject": "math",
+   "cluster": "几何",
+   "de": "Grössen und Masse",
+   "zh": "量与计量",
+   "knowledgePoints": 6,
+   "constellation": "Lib",
+   "constellationZh": "天秤座",
+   "fit": "theme",
+   "reason": "天平对应称量与单位。6 颗连线星正好 6 个知识点。",
+   "visibleAt47N": "full",
+   "lineStarCount": 6,
+   "borrowedCount": 0,
+   "starOrder": [
+    76600,
+    76470,
+    76333,
+    74785,
+    72622,
+    73714
+   ],
+   "borrowedStars": []
+  },
+  "gleichungen": {
+   "subject": "math",
+   "cluster": "方程与代数",
+   "de": "Gleichungen",
+   "zh": "方程",
+   "knowledgePoints": 25,
+   "constellation": "Per",
+   "constellationZh": "英仙座",
+   "fit": "theme",
+   "reason": "大陵五是著名的变星，亮度有规律地变化，对应方程里的变量。",
+   "visibleAt47N": "full",
+   "lineStarCount": 23,
+   "borrowedCount": 2,
+   "starOrder": [
+    19167,
+    19812,
+    19343,
+    17358,
+    17529,
+    18532,
+    18614,
+    18246,
+    17448,
+    16826,
+    15863,
+    14328,
+    13268,
+    13531,
+    14632,
+    14668,
+    14576,
+    14817,
+    14354,
+    13879,
+    13949,
+    12777,
+    8068
+   ],
+   "borrowedStars": [
+    {
+     "hip": 13254,
+     "mag": 4.22,
+     "zh": ""
+    },
+    {
+     "hip": 21476,
+     "mag": 4.25,
+     "zh": ""
+    }
+   ]
+  },
+  "daten": {
+   "subject": "math",
+   "cluster": "数据与概率",
+   "de": "Daten und Kombinatorik",
+   "zh": "数据与组合",
+   "knowledgePoints": 16,
+   "constellation": "Oph",
+   "constellationZh": "蛇夫座",
+   "fit": "cap",
+   "reason": "16 颗连线星正好 16 个知识点。主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 16,
+   "borrowedCount": 0,
+   "starOrder": [
+    88048,
+    87108,
+    86742,
+    86032,
+    83000,
+    81377,
+    84012,
+    84970,
+    85423,
+    79882,
+    79593,
+    80883,
+    80894,
+    80569,
+    80343,
+    80473
+   ],
+   "borrowedStars": []
+  },
+  "englisch-laute": {
+   "subject": "english",
+   "cluster": "发音与语法",
+   "de": "Buchstaben und Aussprache",
+   "zh": "字母与发音",
+   "knowledgePoints": 4,
+   "constellation": "Sct",
+   "constellationZh": "盾牌座",
+   "fit": "cap",
+   "reason": "4 颗正好。星偏暗，主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 4,
+   "borrowedCount": 0,
+   "starOrder": [
+    92175,
+    91117,
+    90595,
+    91726
+   ],
+   "borrowedStars": []
+  },
+  "englisch-woerter": {
+   "subject": "english",
+   "cluster": "发音与语法",
+   "de": "Wortarten",
+   "zh": "词类",
+   "knowledgePoints": 4,
+   "constellation": "Cnc",
+   "constellationZh": "巨蟹座",
+   "fit": "cap",
+   "reason": "容量合适。主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 5,
+   "borrowedCount": 0,
+   "starOrder": [
+    44066,
+    42911,
+    40526,
+    42806
+   ],
+   "borrowedStars": []
+  },
+  "englisch-verben": {
+   "subject": "english",
+   "cluster": "发音与语法",
+   "de": "Verben und Zeitformen",
+   "zh": "动词与时态",
+   "knowledgePoints": 9,
+   "constellation": "Tau",
+   "constellationZh": "金牛座",
+   "fit": "cap",
+   "reason": "亮星毕宿五好找，容量合适。主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 12,
+   "borrowedCount": 0,
+   "starOrder": [
+    26451,
+    21421,
+    20894,
+    20205,
+    18724,
+    16083,
+    15900,
+    16852,
+    18907
+   ],
+   "borrowedStars": []
+  },
+  "englisch-saetze": {
+   "subject": "english",
+   "cluster": "发音与语法",
+   "de": "Sätze bauen",
+   "zh": "造句",
+   "knowledgePoints": 9,
+   "constellation": "Dra",
+   "constellationZh": "天龙座",
+   "fit": "weak",
+   "reason": "一长串首尾相接的星，像一句话。",
+   "visibleAt47N": "full",
+   "lineStarCount": 15,
+   "borrowedCount": 0,
+   "starOrder": [
+    97433,
+    94376,
+    87585,
+    87833,
+    85670,
+    85829,
+    89908,
+    83895,
+    80331
+   ],
+   "borrowedStars": []
+  },
+  "englisch-ich": {
+   "subject": "english",
+   "cluster": "我与日常",
+   "de": "Ich und die anderen",
+   "zh": "我和他人",
+   "knowledgePoints": 6,
+   "constellation": "Gem",
+   "constellationZh": "双子座",
+   "fit": "theme",
+   "reason": "双子是并肩的两个人，对应我和他人。",
+   "visibleAt47N": "full",
+   "lineStarCount": 12,
+   "borrowedCount": 0,
+   "starOrder": [
+    35350,
+    35550,
+    34088,
+    31681,
+    32362,
+    36962
+   ],
+   "borrowedStars": []
+  },
+  "englisch-alltag": {
+   "subject": "english",
+   "cluster": "我与日常",
+   "de": "Alltag und Zuhause",
+   "zh": "日常与家",
+   "knowledgePoints": 7,
+   "constellation": "Cep",
+   "constellationZh": "仙王座",
+   "fit": "theme",
+   "reason": "主星连成的轮廓像一座尖顶小房子，对应家。",
+   "visibleAt47N": "full",
+   "lineStarCount": 10,
+   "borrowedCount": 0,
+   "starOrder": [
+    101093,
+    102422,
+    105199,
+    106032,
+    116727,
+    112724,
+    110991
+   ],
+   "borrowedStars": []
+  },
+  "englisch-essen": {
+   "subject": "english",
+   "cluster": "我与日常",
+   "de": "Essen und Einkaufen",
+   "zh": "饮食与购物",
+   "knowledgePoints": 5,
+   "constellation": "Crt",
+   "constellationZh": "巨爵座",
+   "fit": "theme",
+   "reason": "巨爵是一只杯子，对应饮食。",
+   "visibleAt47N": "full",
+   "lineStarCount": 9,
+   "borrowedCount": 0,
+   "starOrder": [
+    58188,
+    57283,
+    55705,
+    55282,
+    53740
+   ],
+   "borrowedStars": []
+  },
+  "englisch-gesundheit": {
+   "subject": "english",
+   "cluster": "我与日常",
+   "de": "Körper und Gesundheit",
+   "zh": "身体与健康",
+   "knowledgePoints": 2,
+   "constellation": "CMi",
+   "constellationZh": "小犬座",
+   "fit": "cap",
+   "reason": "2 颗连线星正好 2 个知识点。主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 2,
+   "borrowedCount": 0,
+   "starOrder": [
+    37279,
+    36188
+   ],
+   "borrowedStars": []
+  },
+  "englisch-schule": {
+   "subject": "english",
+   "cluster": "学校、休闲与旅行",
+   "de": "Schule und Arbeit",
+   "zh": "学校与工作",
+   "knowledgePoints": 6,
+   "constellation": "Boo",
+   "constellationZh": "牧夫座",
+   "fit": "weak",
+   "reason": "牧夫是劳作的人，对应工作。",
+   "visibleAt47N": "full",
+   "lineStarCount": 12,
+   "borrowedCount": 0,
+   "starOrder": [
+    71795,
+    69673,
+    72105,
+    74666,
+    73555,
+    71075
+   ],
+   "borrowedStars": []
+  },
+  "englisch-freizeit": {
+   "subject": "english",
+   "cluster": "学校、休闲与旅行",
+   "de": "Freizeit und Feste",
+   "zh": "休闲与节日",
+   "knowledgePoints": 8,
+   "constellation": "Cyg",
+   "constellationZh": "天鹅座",
+   "fit": "weak",
+   "reason": "夏季大三角的一角，对应夏夜与假期。",
+   "visibleAt47N": "full",
+   "lineStarCount": 9,
+   "borrowedCount": 0,
+   "starOrder": [
+    104732,
+    102488,
+    100453,
+    102098,
+    97165,
+    95853,
+    94779,
+    98110
+   ],
+   "borrowedStars": []
+  },
+  "englisch-unterwegs": {
+   "subject": "english",
+   "cluster": "学校、休闲与旅行",
+   "de": "Unterwegs",
+   "zh": "出行",
+   "knowledgePoints": 7,
+   "constellation": "Lyn",
+   "constellationZh": "天猫座",
+   "fit": "cap",
+   "reason": "7 颗正好。星偏暗，主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 7,
+   "borrowedCount": 0,
+   "starOrder": [
+    45860,
+    45688,
+    44248,
+    41075,
+    36145,
+    33449,
+    30060
+   ],
+   "borrowedStars": []
+  },
+  "englisch-natur": {
+   "subject": "english",
+   "cluster": "自然与世界",
+   "de": "Natur und Umwelt",
+   "zh": "自然与环境",
+   "knowledgePoints": 6,
+   "constellation": "Leo",
+   "constellationZh": "狮子座",
+   "fit": "theme",
+   "reason": "狮子，对应动物与自然。",
+   "visibleAt47N": "full",
+   "lineStarCount": 9,
+   "borrowedCount": 0,
+   "starOrder": [
+    47908,
+    48455,
+    50335,
+    50583,
+    54872,
+    57632
+   ],
+   "borrowedStars": []
+  },
+  "englisch-gesellschaft": {
+   "subject": "english",
+   "cluster": "自然与世界",
+   "de": "Gesellschaft und Wissen",
+   "zh": "社会与知识",
+   "knowledgePoints": 9,
+   "constellation": "Vir",
+   "constellationZh": "室女座",
+   "fit": "theme",
+   "reason": "常被看作正义女神，对应社会。",
+   "visibleAt47N": "full",
+   "lineStarCount": 13,
+   "borrowedCount": 0,
+   "starOrder": [
+    72220,
+    68520,
+    66249,
+    64238,
+    65474,
+    69701,
+    71957,
+    61941,
+    63090
+   ],
+   "borrowedStars": []
+  },
+  "englisch-kommunizieren": {
+   "subject": "english",
+   "cluster": "自然与世界",
+   "de": "Sich verständigen",
+   "zh": "沟通表达",
+   "knowledgePoints": 1,
+   "constellation": "Tri",
+   "constellationZh": "三角座",
+   "fit": "cap",
+   "reason": "只有 1 个知识点，放进最小的图形里。",
+   "visibleAt47N": "full",
+   "lineStarCount": 3,
+   "borrowedCount": 0,
+   "starOrder": [
+    10670
+   ],
+   "borrowedStars": []
+  },
+  "physik-praxis": {
+   "subject": "physics",
+   "cluster": "力学与热学",
+   "de": "Messen und Experimentieren",
+   "zh": "测量与实验",
+   "knowledgePoints": 1,
+   "constellation": "Sex",
+   "constellationZh": "六分仪座",
+   "fit": "theme",
+   "reason": "六分仪是测量角度的仪器。星都偏暗。",
+   "visibleAt47N": "full",
+   "lineStarCount": 4,
+   "borrowedCount": 0,
+   "starOrder": [
+    51437
+   ],
+   "borrowedStars": []
+  },
+  "physik-mechanik": {
+   "subject": "physics",
+   "cluster": "力学与热学",
+   "de": "Mechanik",
+   "zh": "力学",
+   "knowledgePoints": 13,
+   "constellation": "Peg",
+   "constellationZh": "飞马座",
+   "fit": "weak",
+   "reason": "飞马对应运动。秋季四边形好认。",
+   "visibleAt47N": "full",
+   "lineStarCount": 14,
+   "borrowedCount": 0,
+   "starOrder": [
+    109410,
+    112158,
+    113881,
+    677,
+    1067,
+    113963,
+    112447,
+    112029,
+    109427,
+    107315,
+    112748,
+    112440,
+    109176
+   ],
+   "borrowedStars": []
+  },
+  "physik-waerme": {
+   "subject": "physics",
+   "cluster": "力学与热学",
+   "de": "Wärme und Materie",
+   "zh": "热与物质",
+   "knowledgePoints": 4,
+   "constellation": "For",
+   "constellationZh": "天炉座",
+   "fit": "theme",
+   "reason": "星座名就是炉子。位置偏南，在瑞士贴近地平线。",
+   "visibleAt47N": "full",
+   "lineStarCount": 3,
+   "borrowedCount": 1,
+   "starOrder": [
+    14879,
+    13147,
+    9677
+   ],
+   "borrowedStars": [
+    {
+     "hip": 11918,
+     "mag": 4.96,
+     "zh": ""
+    }
+   ]
+  },
+  "physik-elektrizitaet": {
+   "subject": "physics",
+   "cluster": "电与磁",
+   "de": "Elektrizität und Magnetismus",
+   "zh": "电与磁",
+   "knowledgePoints": 11,
+   "constellation": "UMi",
+   "constellationZh": "小熊座",
+   "fit": "theme",
+   "reason": "北极星所在的星座，对应指南针与磁。",
+   "visibleAt47N": "full",
+   "lineStarCount": 7,
+   "borrowedCount": 4,
+   "starOrder": [
+    11767,
+    85822,
+    82080,
+    77055,
+    72607,
+    75097,
+    79822
+   ],
+   "borrowedStars": [
+    {
+     "hip": 5372,
+     "mag": 4.24,
+     "zh": ""
+    },
+    {
+     "hip": 70692,
+     "mag": 4.25,
+     "zh": ""
+    },
+    {
+     "hip": 73199,
+     "mag": 4.63,
+     "zh": ""
+    },
+    {
+     "hip": 69112,
+     "mag": 4.8,
+     "zh": ""
+    }
+   ]
+  },
+  "physik-optik-akustik": {
+   "subject": "physics",
+   "cluster": "光、声与近代物理",
+   "de": "Schall und Licht",
+   "zh": "声与光",
+   "knowledgePoints": 4,
+   "constellation": "Lyr",
+   "constellationZh": "天琴座",
+   "fit": "theme",
+   "reason": "琴对应声。织女星是夏夜最亮的星之一，对应光。",
+   "visibleAt47N": "full",
+   "lineStarCount": 6,
+   "borrowedCount": 0,
+   "starOrder": [
+    93194,
+    92420,
+    91971,
+    91262
+   ],
+   "borrowedStars": []
+  },
+  "physik-modern": {
+   "subject": "physics",
+   "cluster": "光、声与近代物理",
+   "de": "Moderne Physik",
+   "zh": "近代物理",
+   "knowledgePoints": 2,
+   "constellation": "CVn",
+   "constellationZh": "猎犬座",
+   "fit": "cap",
+   "reason": "2 颗连线星正好 2 个知识点。主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 2,
+   "borrowedCount": 0,
+   "starOrder": [
+    63125,
+    61317
+   ],
+   "borrowedStars": []
+  },
+  "deutsch-woerter": {
+   "subject": "german",
+   "cluster": "词与词形",
+   "de": "Wörter und Wortarten",
+   "zh": "词与词类",
+   "knowledgePoints": 6,
+   "constellation": "CrB",
+   "constellationZh": "北冕座",
+   "fit": "cap",
+   "reason": "半圆形的小星座，容量合适。主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 7,
+   "borrowedCount": 0,
+   "starOrder": [
+    78493,
+    78159,
+    77512,
+    76952,
+    76267,
+    75695
+   ],
+   "borrowedStars": []
+  },
+  "deutsch-formen": {
+   "subject": "german",
+   "cluster": "词与词形",
+   "de": "Formen von Verb und Nomen",
+   "zh": "动词与名词的变形",
+   "knowledgePoints": 5,
+   "constellation": "Crv",
+   "constellationZh": "乌鸦座",
+   "fit": "cap",
+   "reason": "四边形好认，5 颗正好。",
+   "visibleAt47N": "full",
+   "lineStarCount": 5,
+   "borrowedCount": 0,
+   "starOrder": [
+    59199,
+    59316,
+    59803,
+    60965,
+    61359
+   ],
+   "borrowedStars": []
+  },
+  "deutsch-saetze": {
+   "subject": "german",
+   "cluster": "句子与正字法",
+   "de": "Sätze untersuchen",
+   "zh": "句子分析",
+   "knowledgePoints": 8,
+   "constellation": "Aql",
+   "constellationZh": "天鹰座",
+   "fit": "cap",
+   "reason": "8 颗正好。牛郎星在这里。",
+   "visibleAt47N": "full",
+   "lineStarCount": 8,
+   "borrowedCount": 0,
+   "starOrder": [
+    97278,
+    97649,
+    93747,
+    95501,
+    93805,
+    97804,
+    99473,
+    98036
+   ],
+   "borrowedStars": []
+  },
+  "deutsch-rechtschreibung": {
+   "subject": "german",
+   "cluster": "句子与正字法",
+   "de": "Rechtschreibung",
+   "zh": "正字法",
+   "knowledgePoints": 8,
+   "constellation": "Aur",
+   "constellationZh": "御夫座",
+   "fit": "cap",
+   "reason": "亮星五车二好找，容量合适。",
+   "visibleAt47N": "full",
+   "lineStarCount": 9,
+   "borrowedCount": 0,
+   "starOrder": [
+    23453,
+    23416,
+    24608,
+    28360,
+    28380,
+    25428,
+    23015,
+    23767
+   ],
+   "borrowedStars": []
+  },
+  "deutsch-texte": {
+   "subject": "german",
+   "cluster": "阅读与文学",
+   "de": "Texte verstehen",
+   "zh": "文本理解",
+   "knowledgePoints": 6,
+   "constellation": "Ser",
+   "constellationZh": "巨蛇座",
+   "fit": "cap",
+   "reason": "6 颗正好。主题上没有关联。",
+   "visibleAt47N": "full",
+   "lineStarCount": 6,
+   "borrowedCount": 0,
+   "starOrder": [
+    92946,
+    89962,
+    88404,
+    88048,
+    86263,
+    84012
+   ],
+   "borrowedStars": []
+  },
+  "deutsch-literatur": {
+   "subject": "german",
+   "cluster": "阅读与文学",
+   "de": "Literatur und Stil",
+   "zh": "文学与文体",
+   "knowledgePoints": 11,
+   "constellation": "And",
+   "constellationZh": "仙女座",
+   "fit": "theme",
+   "reason": "安德洛墨达公主的希腊神话。这个主题里正好有「古代神话」知识点。",
+   "visibleAt47N": "full",
+   "lineStarCount": 17,
+   "borrowedCount": 0,
+   "starOrder": [
+    9640,
+    5447,
+    3092,
+    677,
+    3031,
+    3693,
+    4463,
+    2912,
+    116631,
+    113726,
+    116805
+   ],
+   "borrowedStars": []
+  },
+  "deutsch-wortschatz": {
+   "subject": "german",
+   "cluster": "词汇与语言",
+   "de": "Wortschatz",
+   "zh": "词汇",
+   "knowledgePoints": 4,
+   "constellation": "Sge",
+   "constellationZh": "天箭座",
+   "fit": "cap",
+   "reason": "4 颗正好，小而清楚。",
+   "visibleAt47N": "full",
+   "lineStarCount": 4,
+   "borrowedCount": 0,
+   "starOrder": [
+    98337,
+    97365,
+    96757,
+    96837
+   ],
+   "borrowedStars": []
+  },
+  "deutsch-sprache": {
+   "subject": "german",
+   "cluster": "词汇与语言",
+   "de": "Sprache und Kommunikation",
+   "zh": "语言与交流",
+   "knowledgePoints": 4,
+   "constellation": "Del",
+   "constellationZh": "海豚座",
+   "fit": "weak",
+   "reason": "海豚以声音互相交流著称。",
+   "visibleAt47N": "full",
+   "lineStarCount": 5,
+   "borrowedCount": 0,
+   "starOrder": [
+    101421,
+    101769,
+    101958,
+    102532
+   ],
+   "borrowedStars": []
+  }
+ },
+ "sparePlanets": {
+  "mercury": {
+   "zh": "水星",
+   "status": "备用",
+   "suggestedSubject": "信息学与编程",
+   "alternativeSubject": null,
+   "reason": "公转最快的行星，88 天绕太阳一圈。名字来自罗马神话里的信使，对应信息的传递。",
+   "lineStarTotal": 33,
+   "reserved": [
+    {
+     "constellation": "Scl",
+     "constellationZh": "玉夫座",
+     "fit": "weak",
+     "reason": "玉夫座原名是雕刻家的工作室，对应动手做东西。",
+     "lineStarCount": 4,
+     "fieldStarCount": 15,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Cae",
+     "constellationZh": "雕具座",
+     "fit": "weak",
+     "reason": "雕具座是一把刻刀，对应工具。",
+     "lineStarCount": 4,
+     "fieldStarCount": 0,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Mic",
+     "constellationZh": "显微镜座",
+     "fit": "weak",
+     "reason": "显微镜座，对应把问题拆细了看。",
+     "lineStarCount": 5,
+     "fieldStarCount": 5,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Lac",
+     "constellationZh": "蝎虎座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 9,
+     "fieldStarCount": 9,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "CrA",
+     "constellationZh": "南冕座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 8,
+     "fieldStarCount": 8,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Equ",
+     "constellationZh": "小马座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 3,
+     "fieldStarCount": 5,
+     "visibleAt47N": "full"
+    }
+   ]
+  },
+  "venus": {
+   "zh": "金星",
+   "status": "备用",
+   "suggestedSubject": "法语",
+   "alternativeSubject": "意大利语",
+   "reason": "夜空里最亮的行星，也是离地球轨道最近的行星，对应德语区学生最先接触的邻居语言。",
+   "lineStarTotal": 71,
+   "reserved": [
+    {
+     "constellation": "Her",
+     "constellationZh": "武仙座",
+     "fit": "weak",
+     "reason": "武仙是希腊神话里的英雄，对应故事与文学。",
+     "lineStarCount": 17,
+     "fieldStarCount": 69,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Sgr",
+     "constellationZh": "人马座",
+     "fit": "weak",
+     "reason": "人马是神话里的射手。位置偏南，在瑞士只能看到一部分。",
+     "lineStarCount": 25,
+     "fieldStarCount": 39,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Cen",
+     "constellationZh": "半人马座",
+     "fit": "weak",
+     "reason": "半人马也是神话人物。在瑞士只能看到一部分。",
+     "lineStarCount": 16,
+     "fieldStarCount": 66,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Com",
+     "constellationZh": "后发座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 3,
+     "fieldStarCount": 29,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "LMi",
+     "constellationZh": "小狮座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 5,
+     "fieldStarCount": 18,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Vul",
+     "constellationZh": "狐狸座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 5,
+     "fieldStarCount": 29,
+     "visibleAt47N": "full"
+    }
+   ]
+  },
+  "uranus": {
+   "zh": "天王星",
+   "status": "备用",
+   "suggestedSubject": "化学",
+   "alternativeSubject": "生物",
+   "reason": "大气里的甲烷让它呈青色。化学元素铀就是以天王星命名的。",
+   "lineStarTotal": 51,
+   "reserved": [
+    {
+     "constellation": "Ant",
+     "constellationZh": "唧筒座",
+     "fit": "theme",
+     "reason": "唧筒座是一台抽气泵，是做气体实验的仪器。",
+     "lineStarCount": 3,
+     "fieldStarCount": 6,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Aqr",
+     "constellationZh": "宝瓶座",
+     "fit": "weak",
+     "reason": "宝瓶是倒水的人，对应液体与溶液。",
+     "lineStarCount": 15,
+     "fieldStarCount": 63,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Lep",
+     "constellationZh": "天兔座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 11,
+     "fieldStarCount": 9,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Mon",
+     "constellationZh": "麒麟座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 9,
+     "fieldStarCount": 14,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Cam",
+     "constellationZh": "鹿豹座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 8,
+     "fieldStarCount": 25,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Col",
+     "constellationZh": "天鸽座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 5,
+     "fieldStarCount": 14,
+     "visibleAt47N": "part"
+    }
+   ]
+  },
+  "neptune": {
+   "zh": "海王星",
+   "status": "备用",
+   "suggestedSubject": "地理",
+   "alternativeSubject": null,
+   "reason": "以罗马神话里的海神命名，深蓝色，对应海洋与地球表面。",
+   "lineStarTotal": 104,
+   "reserved": [
+    {
+     "constellation": "Eri",
+     "constellationZh": "波江座",
+     "fit": "theme",
+     "reason": "波江座是一条河。",
+     "lineStarCount": 27,
+     "fieldStarCount": 59,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Pup",
+     "constellationZh": "船尾座",
+     "fit": "theme",
+     "reason": "船尾座是南船的一部分，对应航海。",
+     "lineStarCount": 11,
+     "fieldStarCount": 72,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Pyx",
+     "constellationZh": "罗盘座",
+     "fit": "theme",
+     "reason": "罗盘座是航海用的罗盘。",
+     "lineStarCount": 4,
+     "fieldStarCount": 8,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Cet",
+     "constellationZh": "鲸鱼座",
+     "fit": "weak",
+     "reason": "鲸鱼座是海里的巨兽。",
+     "lineStarCount": 14,
+     "fieldStarCount": 60,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Psc",
+     "constellationZh": "双鱼座",
+     "fit": "weak",
+     "reason": "双鱼，对应水域。",
+     "lineStarCount": 22,
+     "fieldStarCount": 48,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "PsA",
+     "constellationZh": "南鱼座",
+     "fit": "weak",
+     "reason": "南鱼，对应水域。",
+     "lineStarCount": 8,
+     "fieldStarCount": 13,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Hya",
+     "constellationZh": "长蛇座",
+     "fit": "weak",
+     "reason": "长蛇是水蛇，全天面积最大的星座。",
+     "lineStarCount": 18,
+     "fieldStarCount": 46,
+     "visibleAt47N": "full"
+    }
+   ]
+  },
+  "pluto": {
+   "zh": "冥王星",
+   "status": "可选",
+   "suggestedSubject": "历史",
+   "alternativeSubject": null,
+   "reason": "2006 年被重新归类为矮行星，说明分类会随认识改变。表面有一块心形的浅色平原。",
+   "lineStarTotal": 56,
+   "reserved": [
+    {
+     "constellation": "Sco",
+     "constellationZh": "天蝎座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 14,
+     "fieldStarCount": 43,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "Lup",
+     "constellationZh": "豺狼座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 12,
+     "fieldStarCount": 31,
+     "visibleAt47N": "part"
+    },
+    {
+     "constellation": "CMa",
+     "constellationZh": "大犬座",
+     "fit": "cap",
+     "reason": "凑容量。夜空中最亮的恒星天狼星在这里。",
+     "lineStarCount": 11,
+     "fieldStarCount": 36,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Cap",
+     "constellationZh": "摩羯座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 10,
+     "fieldStarCount": 31,
+     "visibleAt47N": "full"
+    },
+    {
+     "constellation": "Gru",
+     "constellationZh": "天鹤座",
+     "fit": "cap",
+     "reason": "凑容量。主题上没有关联。",
+     "lineStarCount": 9,
+     "fieldStarCount": 14,
+     "visibleAt47N": "part"
+    }
+   ]
+  },
+  "moon": {
+   "zh": "月球",
+   "status": "可选",
+   "suggestedSubject": "入门引导或复习",
+   "alternativeSubject": null,
+   "reason": "离地球最近的天体，大约每 29.5 天盈亏一轮，对应反复出现的复习。它不是学科，不预留星座。",
+   "lineStarTotal": 0,
+   "reserved": []
+  }
+ },
+ "freeConstellations": [
+  "Aps",
+  "Ara",
+  "Car",
+  "Cha",
+  "Cir",
+  "Cru",
+  "Dor",
+  "Hor",
+  "Hyi",
+  "Ind",
+  "Men",
+  "Mus",
+  "Nor",
+  "Oct",
+  "Pav",
+  "Phe",
+  "Pic",
+  "Ret",
+  "Tel",
+  "TrA",
+  "Tuc",
+  "Vel",
+  "Vol"
+ ],
+ "facts": {
+  "Ori": "猎户座是冬季夜空最容易辨认的星座，腰带上的三颗星排成一条直线。",
+  "UMa": "北斗七星是大熊座的一部分。把斗口两颗星的连线延长约五倍，就能找到北极星。",
+  "Per": "大陵五是一颗食变星，大约每 2.9 天变暗一次。每年八月有英仙座流星雨。",
+  "Cas": "仙后座的五颗亮星排成 W 形，在瑞士全年都不会落到地平线下。",
+  "Lib": "天秤座是黄道十二星座里唯一不是生物的一个。",
+  "Tri": "三角座是一个细长的小三角形，在仙女座旁边。",
+  "CVn": "猎犬座在北斗斗柄的下方，最亮的一颗叫常陈一。",
+  "Lyr": "织女星在天琴座，它和牛郎星、天津四组成夏季大三角。"
+ }
+}
