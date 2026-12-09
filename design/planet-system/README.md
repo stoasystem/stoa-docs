@@ -14,7 +14,7 @@
 planet-system/
 ├── planets/                  11 个天体的 SVG：sun mercury venus earth moon mars jupiter saturn uranus neptune pluto
 ├── constellations/           88 个星座各一个 SVG（文件名是 IAU 三字母缩写），加 constellations.json
-├── mapping.json              学科→行星、星团→天区、主题→星座、备用行星→预留星座
+├── mapping.json              学科→行星、星团→天区、主题→星座、备用天体、空闲星座
 ├── tokens.json / tokens.css  颜色、行星配色、阴影、圆角、线宽
 └── scripts/
     ├── build.py              入口，重新生成上面全部文件
@@ -33,7 +33,7 @@ python3 scripts/build.py
 ```
 
 只用 Python 标准库（3.9 以上即可），不联网。输出是确定的，重复运行结果逐字节相同。
-要改颜色或行星画法，改 `scripts/planets.py`；要改主题对应哪个星座、备用行星预留什么，改 `scripts/mapping.py`；然后重新运行。
+要改颜色或行星画法，改 `scripts/planets.py`；要改主题对应哪个星座，改 `scripts/mapping.py`；然后重新运行。
 **不要手改生成出来的文件**，下次生成会被覆盖。
 
 ## 行星
@@ -49,14 +49,14 @@ python3 scripts/build.py
 | mars | 在用 | 德语 |
 | jupiter | 在用 | 物理 |
 | saturn | 在用 | 数学 |
-| mercury | 备用 | 建议：信息学与编程 |
-| venus | 备用 | 建议：法语（备选意大利语） |
-| uranus | 备用 | 建议：化学（备选生物） |
-| neptune | 备用 | 建议：地理 |
-| pluto | 可选 | 建议：历史 |
-| moon | 可选 | 建议：入门引导或复习，不是学科，不预留星座 |
+| mercury | 备用 | 学科未定 |
+| venus | 备用 | 学科未定 |
+| uranus | 备用 | 学科未定 |
+| neptune | 备用 | 学科未定 |
+| pluto | 可选 | 学科未定 |
+| moon | 可选 | 学科未定 |
 
-备用和可选天体对应的学科是设计方的倾向，**没有经过产品确认**。理由和预留的星座在 `mapping.json` 的 `sparePlanets` 里。
+备用和可选天体只备图案，**不预先指定学科，也不预留星座**。新开学科时再从 `freeConstellations` 的 53 个空闲星座里按同样规则挑（瑞士全可见 18、部分可见 12、不可见 23）。
 
 ## 星座
 
@@ -76,7 +76,7 @@ python3 scripts/build.py
 3. **借星。** 知识点比连线星多时，从 `fieldStars` 里按亮度从亮到暗取，这些是星座边界内 6 等以内的真实恒星。目前 5 个主题共借 25 颗，明细在每个主题的 `borrowedStars` 里。
 4. **可见性。** 按北纬 47° 算：连线星的赤纬全部高于 −40° 记 `full`，部分高于记 `part`，全部低于记 `none`。已用的 35 个都是 `full`。注意 `full` 不等于好看到，天炉座最高只到地平线上十几度。
 5. **贴切度。** `theme` 贴切（13 个），`weak` 勉强（6 个），`cap` 只是容量合适（16 个）。每个主题的 `reason` 写了理由。
-6. **备用。** 没用到的 53 个星座里，`part` 或 `full` 的 30 个预留给五颗备用行星（`sparePlanets`），剩下 23 个全是 `none`，列在 `freeConstellations`。
+6. **备用。** 没用到的 53 个星座全部列在 `freeConstellations`，带可见性与容量；备用天体（`sparePlanets`）只有图案和一句天文事实，不绑定学科与星座。
 7. **天区不是真实天区。** 它只是现有星团的新名字，同一天区里的星座在真实夜空并不相邻。
 
 ## Token

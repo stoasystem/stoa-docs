@@ -1162,357 +1162,412 @@
   "mercury": {
    "zh": "水星",
    "status": "备用",
-   "suggestedSubject": "信息学与编程",
-   "alternativeSubject": null,
-   "reason": "公转最快的行星，88 天绕太阳一圈。名字来自罗马神话里的信使，对应信息的传递。",
-   "lineStarTotal": 33,
-   "reserved": [
-    {
-     "constellation": "Scl",
-     "constellationZh": "玉夫座",
-     "fit": "weak",
-     "reason": "玉夫座原名是雕刻家的工作室，对应动手做东西。",
-     "lineStarCount": 4,
-     "fieldStarCount": 15,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Cae",
-     "constellationZh": "雕具座",
-     "fit": "weak",
-     "reason": "雕具座是一把刻刀，对应工具。",
-     "lineStarCount": 4,
-     "fieldStarCount": 0,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Mic",
-     "constellationZh": "显微镜座",
-     "fit": "weak",
-     "reason": "显微镜座，对应把问题拆细了看。",
-     "lineStarCount": 5,
-     "fieldStarCount": 5,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Lac",
-     "constellationZh": "蝎虎座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 9,
-     "fieldStarCount": 9,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "CrA",
-     "constellationZh": "南冕座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 8,
-     "fieldStarCount": 8,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Equ",
-     "constellationZh": "小马座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 3,
-     "fieldStarCount": 5,
-     "visibleAt47N": "full"
-    }
-   ]
+   "subject": null,
+   "fact": "离太阳最近、公转最快的行星，88 天绕太阳一圈。"
   },
   "venus": {
    "zh": "金星",
    "status": "备用",
-   "suggestedSubject": "法语",
-   "alternativeSubject": "意大利语",
-   "reason": "夜空里最亮的行星，也是离地球轨道最近的行星，对应德语区学生最先接触的邻居语言。",
-   "lineStarTotal": 71,
-   "reserved": [
-    {
-     "constellation": "Her",
-     "constellationZh": "武仙座",
-     "fit": "weak",
-     "reason": "武仙是希腊神话里的英雄，对应故事与文学。",
-     "lineStarCount": 17,
-     "fieldStarCount": 69,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Sgr",
-     "constellationZh": "人马座",
-     "fit": "weak",
-     "reason": "人马是神话里的射手。位置偏南，在瑞士只能看到一部分。",
-     "lineStarCount": 25,
-     "fieldStarCount": 39,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Cen",
-     "constellationZh": "半人马座",
-     "fit": "weak",
-     "reason": "半人马也是神话人物。在瑞士只能看到一部分。",
-     "lineStarCount": 16,
-     "fieldStarCount": 66,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Com",
-     "constellationZh": "后发座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 3,
-     "fieldStarCount": 29,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "LMi",
-     "constellationZh": "小狮座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 5,
-     "fieldStarCount": 18,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Vul",
-     "constellationZh": "狐狸座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 5,
-     "fieldStarCount": 29,
-     "visibleAt47N": "full"
-    }
-   ]
+   "subject": null,
+   "fact": "夜空里除月亮外最亮的天体，浓厚的云层把它裹成一颗淡黄色的球。"
   },
   "uranus": {
    "zh": "天王星",
    "status": "备用",
-   "suggestedSubject": "化学",
-   "alternativeSubject": "生物",
-   "reason": "大气里的甲烷让它呈青色。化学元素铀就是以天王星命名的。",
-   "lineStarTotal": 51,
-   "reserved": [
-    {
-     "constellation": "Ant",
-     "constellationZh": "唧筒座",
-     "fit": "theme",
-     "reason": "唧筒座是一台抽气泵，是做气体实验的仪器。",
-     "lineStarCount": 3,
-     "fieldStarCount": 6,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Aqr",
-     "constellationZh": "宝瓶座",
-     "fit": "weak",
-     "reason": "宝瓶是倒水的人，对应液体与溶液。",
-     "lineStarCount": 15,
-     "fieldStarCount": 63,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Lep",
-     "constellationZh": "天兔座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 11,
-     "fieldStarCount": 9,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Mon",
-     "constellationZh": "麒麟座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 9,
-     "fieldStarCount": 14,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Cam",
-     "constellationZh": "鹿豹座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 8,
-     "fieldStarCount": 25,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Col",
-     "constellationZh": "天鸽座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 5,
-     "fieldStarCount": 14,
-     "visibleAt47N": "part"
-    }
-   ]
+   "subject": null,
+   "fact": "大气里的甲烷让它呈青色，自转轴几乎躺平，光环是竖着的。"
   },
   "neptune": {
    "zh": "海王星",
    "status": "备用",
-   "suggestedSubject": "地理",
-   "alternativeSubject": null,
-   "reason": "以罗马神话里的海神命名，深蓝色，对应海洋与地球表面。",
-   "lineStarTotal": 104,
-   "reserved": [
-    {
-     "constellation": "Eri",
-     "constellationZh": "波江座",
-     "fit": "theme",
-     "reason": "波江座是一条河。",
-     "lineStarCount": 27,
-     "fieldStarCount": 59,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Pup",
-     "constellationZh": "船尾座",
-     "fit": "theme",
-     "reason": "船尾座是南船的一部分，对应航海。",
-     "lineStarCount": 11,
-     "fieldStarCount": 72,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Pyx",
-     "constellationZh": "罗盘座",
-     "fit": "theme",
-     "reason": "罗盘座是航海用的罗盘。",
-     "lineStarCount": 4,
-     "fieldStarCount": 8,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Cet",
-     "constellationZh": "鲸鱼座",
-     "fit": "weak",
-     "reason": "鲸鱼座是海里的巨兽。",
-     "lineStarCount": 14,
-     "fieldStarCount": 60,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Psc",
-     "constellationZh": "双鱼座",
-     "fit": "weak",
-     "reason": "双鱼，对应水域。",
-     "lineStarCount": 22,
-     "fieldStarCount": 48,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "PsA",
-     "constellationZh": "南鱼座",
-     "fit": "weak",
-     "reason": "南鱼，对应水域。",
-     "lineStarCount": 8,
-     "fieldStarCount": 13,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Hya",
-     "constellationZh": "长蛇座",
-     "fit": "weak",
-     "reason": "长蛇是水蛇，全天面积最大的星座。",
-     "lineStarCount": 18,
-     "fieldStarCount": 46,
-     "visibleAt47N": "full"
-    }
-   ]
+   "subject": null,
+   "fact": "离太阳最远的行星，深蓝色，以罗马神话里的海神命名。"
   },
   "pluto": {
    "zh": "冥王星",
    "status": "可选",
-   "suggestedSubject": "历史",
-   "alternativeSubject": null,
-   "reason": "2006 年被重新归类为矮行星，说明分类会随认识改变。表面有一块心形的浅色平原。",
-   "lineStarTotal": 56,
-   "reserved": [
-    {
-     "constellation": "Sco",
-     "constellationZh": "天蝎座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 14,
-     "fieldStarCount": 43,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "Lup",
-     "constellationZh": "豺狼座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 12,
-     "fieldStarCount": 31,
-     "visibleAt47N": "part"
-    },
-    {
-     "constellation": "CMa",
-     "constellationZh": "大犬座",
-     "fit": "cap",
-     "reason": "凑容量。夜空中最亮的恒星天狼星在这里。",
-     "lineStarCount": 11,
-     "fieldStarCount": 36,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Cap",
-     "constellationZh": "摩羯座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 10,
-     "fieldStarCount": 31,
-     "visibleAt47N": "full"
-    },
-    {
-     "constellation": "Gru",
-     "constellationZh": "天鹤座",
-     "fit": "cap",
-     "reason": "凑容量。主题上没有关联。",
-     "lineStarCount": 9,
-     "fieldStarCount": 14,
-     "visibleAt47N": "part"
-    }
-   ]
+   "subject": null,
+   "fact": "2006 年被重新归类为矮行星，表面有一块心形的浅色平原。"
   },
   "moon": {
    "zh": "月球",
    "status": "可选",
-   "suggestedSubject": "入门引导或复习",
-   "alternativeSubject": null,
-   "reason": "离地球最近的天体，大约每 29.5 天盈亏一轮，对应反复出现的复习。它不是学科，不预留星座。",
-   "lineStarTotal": 0,
-   "reserved": []
+   "subject": null,
+   "fact": "离地球最近的天体，大约每 29.5 天盈亏一轮。"
   }
  },
  "freeConstellations": [
-  "Aps",
-  "Ara",
-  "Car",
-  "Cha",
-  "Cir",
-  "Cru",
-  "Dor",
-  "Hor",
-  "Hyi",
-  "Ind",
-  "Men",
-  "Mus",
-  "Nor",
-  "Oct",
-  "Pav",
-  "Phe",
-  "Pic",
-  "Ret",
-  "Tel",
-  "TrA",
-  "Tuc",
-  "Vel",
-  "Vol"
+  {
+   "constellation": "Ant",
+   "constellationZh": "唧筒座",
+   "lineStarCount": 3,
+   "fieldStarCount": 6,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Aps",
+   "constellationZh": "天燕座",
+   "lineStarCount": 4,
+   "fieldStarCount": 10,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Aqr",
+   "constellationZh": "宝瓶座",
+   "lineStarCount": 15,
+   "fieldStarCount": 63,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Ara",
+   "constellationZh": "天坛座",
+   "lineStarCount": 7,
+   "fieldStarCount": 11,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Cae",
+   "constellationZh": "雕具座",
+   "lineStarCount": 4,
+   "fieldStarCount": 0,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Cam",
+   "constellationZh": "鹿豹座",
+   "lineStarCount": 8,
+   "fieldStarCount": 25,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "CMa",
+   "constellationZh": "大犬座",
+   "lineStarCount": 11,
+   "fieldStarCount": 36,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Cap",
+   "constellationZh": "摩羯座",
+   "lineStarCount": 10,
+   "fieldStarCount": 31,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Car",
+   "constellationZh": "船底座",
+   "lineStarCount": 17,
+   "fieldStarCount": 51,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Cen",
+   "constellationZh": "半人马座",
+   "lineStarCount": 16,
+   "fieldStarCount": 66,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Cet",
+   "constellationZh": "鲸鱼座",
+   "lineStarCount": 14,
+   "fieldStarCount": 60,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Cha",
+   "constellationZh": "蝘蜓座",
+   "lineStarCount": 5,
+   "fieldStarCount": 10,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Cir",
+   "constellationZh": "圆规座",
+   "lineStarCount": 3,
+   "fieldStarCount": 6,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Col",
+   "constellationZh": "天鸽座",
+   "lineStarCount": 5,
+   "fieldStarCount": 14,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Com",
+   "constellationZh": "后发座",
+   "lineStarCount": 3,
+   "fieldStarCount": 29,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "CrA",
+   "constellationZh": "南冕座",
+   "lineStarCount": 8,
+   "fieldStarCount": 8,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Cru",
+   "constellationZh": "南十字座",
+   "lineStarCount": 4,
+   "fieldStarCount": 15,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Dor",
+   "constellationZh": "剑鱼座",
+   "lineStarCount": 6,
+   "fieldStarCount": 12,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Equ",
+   "constellationZh": "小马座",
+   "lineStarCount": 3,
+   "fieldStarCount": 5,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Eri",
+   "constellationZh": "波江座",
+   "lineStarCount": 27,
+   "fieldStarCount": 59,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Gru",
+   "constellationZh": "天鹤座",
+   "lineStarCount": 9,
+   "fieldStarCount": 14,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Her",
+   "constellationZh": "武仙座",
+   "lineStarCount": 17,
+   "fieldStarCount": 69,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Hor",
+   "constellationZh": "时钟座",
+   "lineStarCount": 6,
+   "fieldStarCount": 6,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Hya",
+   "constellationZh": "长蛇座",
+   "lineStarCount": 18,
+   "fieldStarCount": 46,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Hyi",
+   "constellationZh": "水蛇座",
+   "lineStarCount": 6,
+   "fieldStarCount": 10,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Ind",
+   "constellationZh": "印第安座",
+   "lineStarCount": 5,
+   "fieldStarCount": 7,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Lac",
+   "constellationZh": "蝎虎座",
+   "lineStarCount": 9,
+   "fieldStarCount": 9,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "LMi",
+   "constellationZh": "小狮座",
+   "lineStarCount": 5,
+   "fieldStarCount": 18,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Lep",
+   "constellationZh": "天兔座",
+   "lineStarCount": 11,
+   "fieldStarCount": 9,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Lup",
+   "constellationZh": "豺狼座",
+   "lineStarCount": 12,
+   "fieldStarCount": 31,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Men",
+   "constellationZh": "山案座",
+   "lineStarCount": 4,
+   "fieldStarCount": 10,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Mic",
+   "constellationZh": "显微镜座",
+   "lineStarCount": 5,
+   "fieldStarCount": 5,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Mon",
+   "constellationZh": "麒麟座",
+   "lineStarCount": 9,
+   "fieldStarCount": 14,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Mus",
+   "constellationZh": "苍蝇座",
+   "lineStarCount": 6,
+   "fieldStarCount": 7,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Nor",
+   "constellationZh": "矩尺座",
+   "lineStarCount": 4,
+   "fieldStarCount": 11,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Oct",
+   "constellationZh": "南极座",
+   "lineStarCount": 3,
+   "fieldStarCount": 22,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Pav",
+   "constellationZh": "孔雀座",
+   "lineStarCount": 10,
+   "fieldStarCount": 15,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Phe",
+   "constellationZh": "凤凰座",
+   "lineStarCount": 6,
+   "fieldStarCount": 18,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Pic",
+   "constellationZh": "绘架座",
+   "lineStarCount": 3,
+   "fieldStarCount": 9,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Psc",
+   "constellationZh": "双鱼座",
+   "lineStarCount": 22,
+   "fieldStarCount": 48,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "PsA",
+   "constellationZh": "南鱼座",
+   "lineStarCount": 8,
+   "fieldStarCount": 13,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Pup",
+   "constellationZh": "船尾座",
+   "lineStarCount": 11,
+   "fieldStarCount": 72,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Pyx",
+   "constellationZh": "罗盘座",
+   "lineStarCount": 4,
+   "fieldStarCount": 8,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Ret",
+   "constellationZh": "网罟座",
+   "lineStarCount": 4,
+   "fieldStarCount": 7,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Sgr",
+   "constellationZh": "人马座",
+   "lineStarCount": 25,
+   "fieldStarCount": 39,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Sco",
+   "constellationZh": "天蝎座",
+   "lineStarCount": 14,
+   "fieldStarCount": 43,
+   "visibleAt47N": "part"
+  },
+  {
+   "constellation": "Scl",
+   "constellationZh": "玉夫座",
+   "lineStarCount": 4,
+   "fieldStarCount": 15,
+   "visibleAt47N": "full"
+  },
+  {
+   "constellation": "Tel",
+   "constellationZh": "望远镜座",
+   "lineStarCount": 3,
+   "fieldStarCount": 11,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "TrA",
+   "constellationZh": "南三角座",
+   "lineStarCount": 3,
+   "fieldStarCount": 11,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Tuc",
+   "constellationZh": "杜鹃座",
+   "lineStarCount": 6,
+   "fieldStarCount": 11,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Vel",
+   "constellationZh": "船帆座",
+   "lineStarCount": 8,
+   "fieldStarCount": 62,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Vol",
+   "constellationZh": "飞鱼座",
+   "lineStarCount": 5,
+   "fieldStarCount": 7,
+   "visibleAt47N": "none"
+  },
+  {
+   "constellation": "Vul",
+   "constellationZh": "狐狸座",
+   "lineStarCount": 5,
+   "fieldStarCount": 29,
+   "visibleAt47N": "full"
+  }
  ],
  "facts": {
   "Ori": "猎户座是冬季夜空最容易辨认的星座，腰带上的三颗星排成一条直线。",

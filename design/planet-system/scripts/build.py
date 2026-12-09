@@ -82,11 +82,10 @@ def build_mapping():
             'borrowedStars': [{'hip': int(s['hip']), 'mag': s['mag'], 'zh': sky.zhname(s)} for s in borrowed],
         }
     spare = {}
-    for body, (zh, status, subj, alt, why, cons) in mapping.SPARE.items():
-        spare[body] = {'zh': zh, 'status': status, 'suggestedSubject': subj, 'alternativeSubject': alt or None, 'reason': why,
-                       'lineStarTotal': sum(sky.con(c)['n_line'] for c, _, _ in cons),
-                       'reserved': [{'constellation': cid, 'constellationZh': sky.con(cid)['zh'], 'fit': ft, 'reason': rs, 'lineStarCount': sky.con(cid)['n_line'],
-                                     'fieldStarCount': sky.con(cid)['n_field'], 'visibleAt47N': sky.con(cid)['vis']} for cid, ft, rs in cons]}
+    for body, (zh, status, fact) in mapping.SPARE.items():
+        spare[body] = {'zh': zh, 'status': status, 'subject': None, 'fact': fact}
+    free = [{'constellation': c, 'constellationZh': sky.con(c)['zh'], 'lineStarCount': sky.con(c)['n_line'],
+             'fieldStarCount': sky.con(c)['n_field'], 'visibleAt47N': sky.con(c)['vis']} for c in mapping.FREE]
     dump('mapping.json', {
         'fitLevels': mapping.FIT, 'visibility': mapping.VIS,
         'subjects': {s: {'zh': SUBJECT_ZH[s], 'planet': p, 'planetZh': planets.ZH[p], 'reason': mapping.PLANET_WHY[s],
@@ -95,7 +94,7 @@ def build_mapping():
         'clusters': [{'subject': s, 'skyRegionZh': cl, 'topics': ids} for s, cl, ids in mapping.CLUSTERS],
         'topics': topics,
         'sparePlanets': spare,
-        'freeConstellations': mapping.FREE,
+        'freeConstellations': free,
         'facts': mapping.FACT,
     })
 

@@ -100,28 +100,17 @@ PLANET_WHY = {
     'math': '光环是太阳系里最显眼的几何图形。知识点最多的学科，配辨识度最高的行星。',
 }
 CAP_WHY = '凑容量。主题上没有关联。'
-# body: (zh, status, suggested subject, alternative, one-sentence reason, [(constellation, fit, reason)])
+# body: (zh, status, one-sentence fact). Subjects are not assigned until a new subject is planned.
 SPARE = {
-    'mercury': ('水星', '备用', '信息学与编程', '', '公转最快的行星，88 天绕太阳一圈。名字来自罗马神话里的信使，对应信息的传递。', [
-        ('Scl', 'weak', '玉夫座原名是雕刻家的工作室，对应动手做东西。'), ('Cae', 'weak', '雕具座是一把刻刀，对应工具。'), ('Mic', 'weak', '显微镜座，对应把问题拆细了看。'),
-        ('Lac', 'cap', CAP_WHY), ('CrA', 'cap', CAP_WHY), ('Equ', 'cap', CAP_WHY)]),
-    'venus': ('金星', '备用', '法语', '意大利语', '夜空里最亮的行星，也是离地球轨道最近的行星，对应德语区学生最先接触的邻居语言。', [
-        ('Her', 'weak', '武仙是希腊神话里的英雄，对应故事与文学。'), ('Sgr', 'weak', '人马是神话里的射手。位置偏南，在瑞士只能看到一部分。'), ('Cen', 'weak', '半人马也是神话人物。在瑞士只能看到一部分。'),
-        ('Com', 'cap', CAP_WHY), ('LMi', 'cap', CAP_WHY), ('Vul', 'cap', CAP_WHY)]),
-    'uranus': ('天王星', '备用', '化学', '生物', '大气里的甲烷让它呈青色。化学元素铀就是以天王星命名的。', [
-        ('Ant', 'theme', '唧筒座是一台抽气泵，是做气体实验的仪器。'), ('Aqr', 'weak', '宝瓶是倒水的人，对应液体与溶液。'),
-        ('Lep', 'cap', CAP_WHY), ('Mon', 'cap', CAP_WHY), ('Cam', 'cap', CAP_WHY), ('Col', 'cap', CAP_WHY)]),
-    'neptune': ('海王星', '备用', '地理', '', '以罗马神话里的海神命名，深蓝色，对应海洋与地球表面。', [
-        ('Eri', 'theme', '波江座是一条河。'), ('Pup', 'theme', '船尾座是南船的一部分，对应航海。'), ('Pyx', 'theme', '罗盘座是航海用的罗盘。'),
-        ('Cet', 'weak', '鲸鱼座是海里的巨兽。'), ('Psc', 'weak', '双鱼，对应水域。'), ('PsA', 'weak', '南鱼，对应水域。'), ('Hya', 'weak', '长蛇是水蛇，全天面积最大的星座。')]),
-    'pluto': ('冥王星', '可选', '历史', '', '2006 年被重新归类为矮行星，说明分类会随认识改变。表面有一块心形的浅色平原。', [
-        ('Sco', 'cap', CAP_WHY), ('Lup', 'cap', CAP_WHY), ('CMa', 'cap', '凑容量。夜空中最亮的恒星天狼星在这里。'), ('Cap', 'cap', CAP_WHY), ('Gru', 'cap', CAP_WHY)]),
-    'moon': ('月球', '可选', '入门引导或复习', '', '离地球最近的天体，大约每 29.5 天盈亏一轮，对应反复出现的复习。它不是学科，不预留星座。', []),
+    'mercury': ('水星', '备用', '离太阳最近、公转最快的行星，88 天绕太阳一圈。'),
+    'venus': ('金星', '备用', '夜空里除月亮外最亮的天体，浓厚的云层把它裹成一颗淡黄色的球。'),
+    'uranus': ('天王星', '备用', '大气里的甲烷让它呈青色，自转轴几乎躺平，光环是竖着的。'),
+    'neptune': ('海王星', '备用', '离太阳最远的行星，深蓝色，以罗马神话里的海神命名。'),
+    'pluto': ('冥王星', '可选', '2006 年被重新归类为矮行星，表面有一块心形的浅色平原。'),
+    'moon': ('月球', '可选', '离地球最近的天体，大约每 29.5 天盈亏一轮。'),
 }
-RESERVED = {cid: body for body, v in SPARE.items() for cid, _, _ in v[5]}
-assert len(RESERVED) == 30 and not set(RESERVED) & set(USED)
-FREE = [c for c in sky.ZH if c not in USED and c not in RESERVED]
-assert len(FREE) == 23
+FREE = [c for c in sky.ZH if c not in USED]
+assert len(FREE) == 53
 
 if __name__ == '__main__':
     for r in rows():
