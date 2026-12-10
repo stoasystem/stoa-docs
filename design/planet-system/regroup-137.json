@@ -1,0 +1,1051 @@
+{
+  "math": [
+    {
+      "regionId": "math-integers",
+      "regionName_zh": "整数、四则与逻辑",
+      "sector_zh": "数与运算",
+      "constellation": "Gem",
+      "constellation_zh": "双子座",
+      "constellation_la": "Gemini",
+      "visibleAt47N": "full",
+      "lineStars": 12,
+      "unitCount": 12,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "zahlen"
+      ],
+      "units": [
+        "zahlen-zahlenraum-bis-20",
+        "zahlen-plus-und-minus-bis-10",
+        "zahlen-stellenwerte-und-zahlensysteme",
+        "zahlen-addition-und-subtraktion-bis-20",
+        "zahlen-u2",
+        "zahlen-plus-und-minus-bis-100",
+        "zahlen-plus-und-minus-bis-1000",
+        "zahlen-u1",
+        "zahlen-einmaleins-und-teilen",
+        "zahlen-rechengesetze-und-rechenreihenfolge",
+        "zahlen-mehrstellig-multiplizieren-und-dividieren",
+        "zahlen-mengenoperationen-und-logik"
+      ]
+    },
+    {
+      "regionId": "math-fractions",
+      "regionName_zh": "分数、小数与百分数",
+      "sector_zh": "数与运算",
+      "constellation": "Lep",
+      "constellation_zh": "天兔座",
+      "constellation_la": "Lepus",
+      "visibleAt47N": "full",
+      "lineStars": 11,
+      "unitCount": 11,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "brueche",
+        "prozentrechnung",
+        "zahlen"
+      ],
+      "units": [
+        "brueche-u1",
+        "brueche-u2",
+        "brueche-brueche-und-dezimalzahlen-verstehen",
+        "brueche-brueche-kuerzen-addieren-und-subtrahieren",
+        "zahlen-rechnen-mit-dezimalzahlen",
+        "brueche-brueche-multiplizieren-und-dividieren",
+        "zahlen-dezimalstellen-runden-und-ueberschlagen",
+        "prozentrechnung-u1",
+        "prozentrechnung-u2",
+        "prozentrechnung-prozente-und-prozentrechnung",
+        "prozentrechnung-verhaeltnisse-und-proportionalitaet"
+      ]
+    },
+    {
+      "regionId": "math-number-systems",
+      "regionName_zh": "数的性质与扩充",
+      "sector_zh": "数与运算",
+      "constellation": "Mon",
+      "constellation_zh": "麒麟座",
+      "constellation_la": "Monoceros",
+      "visibleAt47N": "full",
+      "lineStars": 9,
+      "unitCount": 9,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "zahlen"
+      ],
+      "units": [
+        "zahlen-u3",
+        "zahlen-teilbarkeit-primzahlen-ggt-kgv",
+        "zahlen-negative-und-rationale-zahlen",
+        "zahlen-rechnen-mit-rationalen-zahlen",
+        "zahlen-potenzen-und-potenzgesetze",
+        "zahlen-wurzeln-und-reelle-zahlen",
+        "zahlen-rechnen-mit-quadratwurzeln",
+        "zahlen-mengen-und-teilmengen",
+        "zahlen-komplexe-zahlen"
+      ]
+    },
+    {
+      "regionId": "math-sequences",
+      "regionName_zh": "规律与数列",
+      "sector_zh": "数与运算",
+      "constellation": "Vul",
+      "constellation_zh": "狐狸座",
+      "constellation_la": "Vulpecula",
+      "visibleAt47N": "full",
+      "lineStars": 5,
+      "unitCount": 5,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "zahlen"
+      ],
+      "units": [
+        "zahlen-u4",
+        "zahlen-muster-und-knobelaufgaben",
+        "zahlen-folgen-rekursion-und-induktion",
+        "zahlen-arithmetische-folgen",
+        "zahlen-geometrische-folgen"
+      ]
+    },
+    {
+      "regionId": "math-equations",
+      "regionName_zh": "式、方程与不等式",
+      "sector_zh": "代数",
+      "constellation": "Vir",
+      "constellation_zh": "室女座",
+      "constellation_la": "Virgo",
+      "visibleAt47N": "full",
+      "lineStars": 13,
+      "unitCount": 13,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "gleichungen"
+      ],
+      "units": [
+        "gleichungen-u1",
+        "gleichungen-u2",
+        "gleichungen-ersetzen-und-groessenbeziehungen",
+        "gleichungen-terme-aufstellen-und-berechnen",
+        "gleichungen-lineare-gleichungen-loesen",
+        "gleichungen-sachaufgaben-mit-gleichungen",
+        "gleichungen-lineare-gleichungssysteme",
+        "gleichungen-ungleichungen-und-ihre-eigenschaften",
+        "gleichungen-lineare-ungleichungen-loesen-und-anwenden",
+        "gleichungen-rechnen-mit-polynomen",
+        "gleichungen-binomische-formeln-und-faktorisieren",
+        "gleichungen-bruchterme-und-bruchgleichungen",
+        "gleichungen-quadratische-gleichungen"
+      ]
+    },
+    {
+      "regionId": "math-functions",
+      "regionName_zh": "函数、三角与导数",
+      "sector_zh": "代数",
+      "constellation": "Tau",
+      "constellation_zh": "金牛座",
+      "constellation_la": "Taurus",
+      "visibleAt47N": "full",
+      "lineStars": 12,
+      "unitCount": 12,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "gleichungen"
+      ],
+      "units": [
+        "gleichungen-funktionsbegriff-und-darstellungen",
+        "gleichungen-lineare-funktionen",
+        "gleichungen-umgekehrt-proportionale-funktionen",
+        "gleichungen-quadratische-funktionen",
+        "gleichungen-funktionen-und-funktionsmodelle",
+        "gleichungen-eigenschaften-von-funktionen",
+        "gleichungen-exponential-und-logarithmusfunktionen",
+        "gleichungen-bogenmass-und-einheitskreis",
+        "gleichungen-trigonometrische-formeln",
+        "gleichungen-trigonometrische-funktionen",
+        "gleichungen-ableitung-und-ableitungsregeln",
+        "gleichungen-monotonie-und-extremwerte"
+      ]
+    },
+    {
+      "regionId": "math-measures",
+      "regionName_zh": "量、周长与面积",
+      "sector_zh": "几何",
+      "constellation": "Crt",
+      "constellation_zh": "巨爵座",
+      "constellation_la": "Crater",
+      "visibleAt47N": "full",
+      "lineStars": 9,
+      "unitCount": 9,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "geometrie",
+        "groessen"
+      ],
+      "units": [
+        "groessen-u1",
+        "groessen-u2",
+        "groessen-u3",
+        "groessen-gewicht-hohlmasse-und-geld",
+        "groessen-zeit-uhrzeit-und-zeitdauer",
+        "groessen-laengen-und-flaechen",
+        "geometrie-u1",
+        "geometrie-umfang-und-flaeche-ebener-figuren",
+        "geometrie-kreis-umfang-flaeche-und-sektor"
+      ]
+    },
+    {
+      "regionId": "math-shapes",
+      "regionName_zh": "图形、位置与变换",
+      "sector_zh": "几何",
+      "constellation": "LMi",
+      "constellation_zh": "小狮座",
+      "constellation_la": "Leo Minor",
+      "visibleAt47N": "full",
+      "lineStars": 5,
+      "unitCount": 5,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "geometrie"
+      ],
+      "units": [
+        "geometrie-ebene-figuren-und-vielecke",
+        "geometrie-lage-richtung-und-koordinaten",
+        "geometrie-u3",
+        "geometrie-verschiebung-und-drehung",
+        "geometrie-achsen-und-punktsymmetrie"
+      ]
+    },
+    {
+      "regionId": "math-plane-geometry",
+      "regionName_zh": "线、角、三角形与圆",
+      "sector_zh": "几何",
+      "constellation": "CMa",
+      "constellation_zh": "大犬座",
+      "constellation_la": "Canis Maior",
+      "visibleAt47N": "full",
+      "lineStars": 11,
+      "unitCount": 11,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "geometrie"
+      ],
+      "units": [
+        "geometrie-strecken-geraden-senkrechte-und-parallelen",
+        "geometrie-winkel-messen-und-berechnen",
+        "geometrie-winkel-an-parallelen-und-beweise",
+        "geometrie-dreiecke-und-winkelsummen",
+        "geometrie-kongruenz-und-gleichschenklige-dreiecke",
+        "geometrie-rechtwinklige-dreiecke-und-pythagoras",
+        "geometrie-besondere-linien-inkreis-und-umkreis",
+        "geometrie-aehnlichkeit-und-zentrische-streckung",
+        "geometrie-trigonometrie",
+        "geometrie-parallelogramme-und-besondere-vierecke",
+        "geometrie-kreissaetze-sehnen-tangenten-umfangswinkel"
+      ]
+    },
+    {
+      "regionId": "math-solids",
+      "regionName_zh": "立体与空间",
+      "sector_zh": "几何",
+      "constellation": "Lyn",
+      "constellation_zh": "天猫座",
+      "constellation_la": "Lynx",
+      "visibleAt47N": "full",
+      "lineStars": 7,
+      "unitCount": 7,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "geometrie"
+      ],
+      "units": [
+        "geometrie-u4",
+        "geometrie-koerper-ansichten-und-netze",
+        "geometrie-u2",
+        "geometrie-volumen-und-oberflaeche-von-koerpern",
+        "geometrie-koerper-darstellen-projektionen-schraegbilder",
+        "geometrie-geraden-und-ebenen-im-raum",
+        "geometrie-vektoren-und-koordinaten-im-raum"
+      ]
+    },
+    {
+      "regionId": "math-lines-circles",
+      "regionName_zh": "直线与圆的方程",
+      "sector_zh": "几何",
+      "constellation": "CVn",
+      "constellation_zh": "猎犬座",
+      "constellation_la": "Canes Venatici",
+      "visibleAt47N": "full",
+      "lineStars": 2,
+      "unitCount": 2,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "geometrie"
+      ],
+      "units": [
+        "geometrie-geraden-in-der-koordinatenebene",
+        "geometrie-kreisgleichungen-und-lage-zum-kreis"
+      ]
+    },
+    {
+      "regionId": "math-conics",
+      "regionName_zh": "圆锥曲线",
+      "sector_zh": "几何",
+      "constellation": "CMi",
+      "constellation_zh": "小犬座",
+      "constellation_la": "Canis Minor",
+      "visibleAt47N": "full",
+      "lineStars": 2,
+      "unitCount": 2,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "geometrie"
+      ],
+      "units": [
+        "geometrie-ellipse",
+        "geometrie-hyperbel-und-parabel"
+      ]
+    },
+    {
+      "regionId": "math-vectors",
+      "regionName_zh": "向量",
+      "sector_zh": "几何",
+      "constellation": "Tri",
+      "constellation_zh": "三角座",
+      "constellation_la": "Triangulum",
+      "visibleAt47N": "full",
+      "lineStars": 3,
+      "unitCount": 3,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "geometrie"
+      ],
+      "units": [
+        "geometrie-vektoren-in-der-ebene",
+        "geometrie-skalarprodukt-und-geometrie-mit-vektoren",
+        "geometrie-lage-winkel-und-abstaende-mit-vektoren"
+      ]
+    },
+    {
+      "regionId": "math-statistics",
+      "regionName_zh": "统计",
+      "sector_zh": "数据与概率",
+      "constellation": "Cam",
+      "constellation_zh": "鹿豹座",
+      "constellation_la": "Camelopardalis",
+      "visibleAt47N": "full",
+      "lineStars": 8,
+      "unitCount": 8,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "daten"
+      ],
+      "units": [
+        "daten-u1",
+        "daten-daten-ordnen-und-darstellen",
+        "daten-mittelwert-median-und-modalwert",
+        "daten-diagramme-und-histogramme-lesen",
+        "daten-stichproben-und-stichprobenverfahren",
+        "daten-statistische-untersuchungen-durchfuehren",
+        "daten-streuung-quartile-und-boxplots",
+        "daten-korrelation-und-lineare-regression"
+      ]
+    },
+    {
+      "regionId": "math-counting",
+      "regionName_zh": "计数与组合",
+      "sector_zh": "数据与概率",
+      "constellation": "For",
+      "constellation_zh": "天炉座",
+      "constellation_la": "Fornax",
+      "visibleAt47N": "full",
+      "lineStars": 3,
+      "unitCount": 3,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "daten"
+      ],
+      "units": [
+        "daten-u2",
+        "daten-zaehlprinzipien-und-variationen",
+        "daten-kombinationen-und-binomischer-lehrsatz"
+      ]
+    },
+    {
+      "regionId": "math-probability",
+      "regionName_zh": "概率",
+      "sector_zh": "数据与概率",
+      "constellation": "Cnc",
+      "constellation_zh": "巨蟹座",
+      "constellation_la": "Cancer",
+      "visibleAt47N": "full",
+      "lineStars": 5,
+      "unitCount": 5,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "daten"
+      ],
+      "units": [
+        "daten-zufall-und-wahrscheinlichkeit-einschaetzen",
+        "daten-wahrscheinlichkeiten-berechnen",
+        "daten-ereignisse-und-mehrstufige-zufallsexperimente",
+        "daten-bedingte-wahrscheinlichkeit-und-bayes",
+        "daten-zufallsvariablen-und-verteilungen"
+      ]
+    }
+  ],
+  "english": [
+    {
+      "regionId": "english-sounds",
+      "regionName_zh": "字母与发音",
+      "sector_zh": "发音与语法",
+      "constellation": "Ari",
+      "constellation_zh": "白羊座",
+      "constellation_la": "Aries",
+      "visibleAt47N": "full",
+      "lineStars": 4,
+      "unitCount": 4,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-laute"
+      ],
+      "units": [
+        "englisch-laute-alphabet-und-anlaute",
+        "englisch-laute-kurze-und-lange-vokale",
+        "englisch-laute-betonung-satzmelodie-und-pausen",
+        "englisch-laute-aussprache-im-wort-und-im-redefluss"
+      ]
+    },
+    {
+      "regionId": "english-word-classes",
+      "regionName_zh": "词类",
+      "sector_zh": "发音与语法",
+      "constellation": "Scl",
+      "constellation_zh": "玉夫座",
+      "constellation_la": "Sculptor",
+      "visibleAt47N": "full",
+      "lineStars": 4,
+      "unitCount": 4,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-woerter"
+      ],
+      "units": [
+        "englisch-woerter-this-these-und-plural-von-nomen",
+        "englisch-woerter-adjektive-steigerung-und-wortbildung",
+        "englisch-woerter-praepositionen-adverbien-und-verbindungswoerter",
+        "englisch-woerter-besitz-und-pronomen"
+      ]
+    },
+    {
+      "regionId": "english-verbs",
+      "regionName_zh": "动词与时态",
+      "sector_zh": "发音与语法",
+      "constellation": "Lac",
+      "constellation_zh": "蝎虎座",
+      "constellation_la": "Lacerta",
+      "visibleAt47N": "full",
+      "lineStars": 9,
+      "unitCount": 9,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-verben"
+      ],
+      "units": [
+        "englisch-verben-be-have-und-simple-present",
+        "englisch-verben-pflicht-erlaubnis-und-vermutung",
+        "englisch-verben-faehigkeiten-bitten-und-ratschlaege",
+        "englisch-verben-present-progressive-und-zukunft",
+        "englisch-verben-simple-past-und-past-progressive",
+        "englisch-verben-infinitiv-und-gerundium",
+        "englisch-verben-perfekt-und-zeitformen-unterscheiden",
+        "englisch-verben-das-passiv",
+        "englisch-verben-partizipien-und-partizipialkonstruktionen"
+      ]
+    },
+    {
+      "regionId": "english-sentences",
+      "regionName_zh": "句子与交流",
+      "sector_zh": "发音与语法",
+      "constellation": "Cep",
+      "constellation_zh": "仙王座",
+      "constellation_la": "Cepheus",
+      "visibleAt47N": "full",
+      "lineStars": 10,
+      "unitCount": 10,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-kommunizieren",
+        "englisch-saetze"
+      ],
+      "units": [
+        "englisch-saetze-fragen-mit-fragewoertern",
+        "englisch-saetze-ja-nein-fragen-und-question-tags",
+        "englisch-saetze-aussagen-aufforderungen-und-ausrufe",
+        "englisch-saetze-bedingung-gegensatz-und-zweck",
+        "englisch-saetze-satzglieder-und-satzbau",
+        "englisch-saetze-nominalsaetze-und-indirekte-rede",
+        "englisch-saetze-relativsaetze-und-appositionssaetze",
+        "englisch-saetze-irreale-bedingungen-und-konjunktiv",
+        "englisch-saetze-hervorhebung-inversion-und-ellipse",
+        "englisch-kommunizieren-texte-verstehen-und-im-alltag-kommunizieren"
+      ]
+    },
+    {
+      "regionId": "english-me-health",
+      "regionName_zh": "我、家人与健康",
+      "sector_zh": "我与日常",
+      "constellation": "PsA",
+      "constellation_zh": "南鱼座",
+      "constellation_la": "Piscis Austrinus",
+      "visibleAt47N": "full",
+      "lineStars": 8,
+      "unitCount": 8,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-gesundheit",
+        "englisch-ich"
+      ],
+      "units": [
+        "englisch-ich-familie",
+        "englisch-ich-begruessen-und-sich-vorstellen",
+        "englisch-ich-aussehen-und-koerpersprache",
+        "englisch-ich-personen-und-charakter-beschreiben",
+        "englisch-ich-gefuehle-ratschlaege-und-durchhalten",
+        "englisch-ich-frueher-und-heute",
+        "englisch-gesundheit-gesicht-beschwerden-und-erste-hilfe",
+        "englisch-gesundheit-sport-und-gesunde-gewohnheiten"
+      ]
+    },
+    {
+      "regionId": "english-food",
+      "regionName_zh": "饮食与购物",
+      "sector_zh": "我与日常",
+      "constellation": "Cas",
+      "constellation_zh": "仙后座",
+      "constellation_la": "Cassiopeia",
+      "visibleAt47N": "full",
+      "lineStars": 5,
+      "unitCount": 5,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-essen"
+      ],
+      "units": [
+        "englisch-essen-essen-anbieten-und-bestellen",
+        "englisch-essen-lebensmittel-und-lieblingsessen",
+        "englisch-essen-einkaufen-und-taschengeld",
+        "englisch-essen-kochen-und-esskultur",
+        "englisch-essen-produkte-wert-und-konsum"
+      ]
+    },
+    {
+      "regionId": "english-daily-school",
+      "regionName_zh": "日常与学校",
+      "sector_zh": "我与日常",
+      "constellation": "Peg",
+      "constellation_zh": "飞马座",
+      "constellation_la": "Pegasus",
+      "visibleAt47N": "full",
+      "lineStars": 14,
+      "unitCount": 14,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-alltag",
+        "englisch-gesellschaft",
+        "englisch-schule"
+      ],
+      "units": [
+        "englisch-alltag-zahlen-und-ordnungszahlen",
+        "englisch-alltag-haus-zimmer-und-ortsangaben",
+        "englisch-alltag-farben-kleidung-und-besitz",
+        "englisch-alltag-uhrzeit-und-tagesablauf",
+        "englisch-alltag-monate-und-datum",
+        "englisch-alltag-wochentage-und-alltagstaetigkeiten",
+        "englisch-alltag-von-frueher-erzaehlen",
+        "englisch-gesellschaft-regeln-in-schule-und-alltag",
+        "englisch-schule-schulzimmer-und-schulsachen",
+        "englisch-schule-berufe-und-arbeitsorte",
+        "englisch-schule-orte-faecher-und-regeln-in-der-schule",
+        "englisch-schule-berufsplaene-und-bewerbung",
+        "englisch-schule-lernmethoden-und-schulabschluss",
+        "englisch-schule-schulalltag-kurse-und-clubs"
+      ]
+    },
+    {
+      "regionId": "english-leisure",
+      "regionName_zh": "休闲、节庆与参与",
+      "sector_zh": "休闲与出行",
+      "constellation": "Aur",
+      "constellation_zh": "御夫座",
+      "constellation_la": "Auriga",
+      "visibleAt47N": "full",
+      "lineStars": 9,
+      "unitCount": 9,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-freizeit",
+        "englisch-gesellschaft"
+      ],
+      "units": [
+        "englisch-freizeit-spielsachen-hobbys-und-faehigkeiten",
+        "englisch-freizeit-das-wochenende",
+        "englisch-freizeit-sport-und-wettkaempfe",
+        "englisch-freizeit-fernsehen-und-internet",
+        "englisch-freizeit-partys-und-feste",
+        "englisch-freizeit-buecher-filme-und-science-fiction",
+        "englisch-freizeit-musik-und-auffuehrungen",
+        "englisch-freizeit-feste-und-traditionen",
+        "englisch-gesellschaft-helfen-und-sich-engagieren"
+      ]
+    },
+    {
+      "regionId": "english-travel",
+      "regionName_zh": "出行与旅行",
+      "sector_zh": "休闲与出行",
+      "constellation": "UMi",
+      "constellation_zh": "小熊座",
+      "constellation_la": "Ursa Minor",
+      "visibleAt47N": "full",
+      "lineStars": 7,
+      "unitCount": 7,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-unterwegs"
+      ],
+      "units": [
+        "englisch-unterwegs-laender-sprachen-und-umgangsformen",
+        "englisch-unterwegs-verkehrsmittel-und-schulweg",
+        "englisch-unterwegs-von-ausfluegen-und-ferien-erzaehlen",
+        "englisch-unterwegs-orte-in-der-stadt-und-wege",
+        "englisch-unterwegs-reisen-planen-und-sehenswuerdigkeiten",
+        "englisch-unterwegs-kulturelle-vielfalt-und-austausch",
+        "englisch-unterwegs-bahnreisen-und-seereisen"
+      ]
+    },
+    {
+      "regionId": "english-nature-science",
+      "regionName_zh": "自然、科学与未来",
+      "sector_zh": "自然与世界",
+      "constellation": "Cap",
+      "constellation_zh": "摩羯座",
+      "constellation_la": "Capricornus",
+      "visibleAt47N": "full",
+      "lineStars": 10,
+      "unitCount": 10,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-gesellschaft",
+        "englisch-natur"
+      ],
+      "units": [
+        "englisch-natur-tiere",
+        "englisch-natur-wetter-und-jahreszeiten",
+        "englisch-natur-bauernhof-und-landwirtschaft",
+        "englisch-natur-naturparks-und-naturschutz",
+        "englisch-natur-umweltschutz-und-klima",
+        "englisch-natur-unwetter-und-naturkatastrophen",
+        "englisch-gesellschaft-weltraum-und-raumfahrt",
+        "englisch-gesellschaft-wissenschaftliche-forschung",
+        "englisch-gesellschaft-erfindungen-und-leistungen",
+        "englisch-gesellschaft-leben-und-technik-der-zukunft"
+      ]
+    },
+    {
+      "regionId": "english-culture",
+      "regionName_zh": "故事、艺术与文化遗产",
+      "sector_zh": "自然与世界",
+      "constellation": "Equ",
+      "constellation_zh": "小马座",
+      "constellation_la": "Equuleus",
+      "visibleAt47N": "full",
+      "lineStars": 3,
+      "unitCount": 3,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "englisch-gesellschaft"
+      ],
+      "units": [
+        "englisch-gesellschaft-geschichten-mythen-und-gedichte",
+        "englisch-gesellschaft-kunst-und-ausstellungen",
+        "englisch-gesellschaft-kulturerbe-schuetzen"
+      ]
+    }
+  ],
+  "german": [
+    {
+      "regionId": "german-word-classes",
+      "regionName_zh": "词类与格",
+      "sector_zh": "词与词形",
+      "constellation": "CrB",
+      "constellation_zh": "北冕座",
+      "constellation_la": "Corona Borealis",
+      "visibleAt47N": "full",
+      "lineStars": 7,
+      "unitCount": 7,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "deutsch-formen",
+        "deutsch-woerter"
+      ],
+      "units": [
+        "deutsch-woerter-nomen",
+        "deutsch-woerter-verb",
+        "deutsch-woerter-adjektiv",
+        "deutsch-woerter-pronomen",
+        "deutsch-woerter-partikel",
+        "deutsch-woerter-wortbausteine",
+        "deutsch-formen-faelle"
+      ]
+    },
+    {
+      "regionId": "german-verb-forms",
+      "regionName_zh": "动词形式",
+      "sector_zh": "词与词形",
+      "constellation": "Sex",
+      "constellation_zh": "六分仪座",
+      "constellation_la": "Sextans",
+      "visibleAt47N": "full",
+      "lineStars": 4,
+      "unitCount": 4,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "deutsch-formen"
+      ],
+      "units": [
+        "deutsch-formen-praesens-praeteritum-perfekt",
+        "deutsch-formen-plusquamperfekt-futur",
+        "deutsch-formen-modus",
+        "deutsch-formen-aktiv-passiv"
+      ]
+    },
+    {
+      "regionId": "german-sentences",
+      "regionName_zh": "句子与语言系统",
+      "sector_zh": "句子与正字法",
+      "constellation": "Leo",
+      "constellation_zh": "狮子座",
+      "constellation_la": "Leo",
+      "visibleAt47N": "full",
+      "lineStars": 9,
+      "unitCount": 9,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "deutsch-saetze",
+        "deutsch-sprache"
+      ],
+      "units": [
+        "deutsch-saetze-satzarten",
+        "deutsch-saetze-verbale-teile",
+        "deutsch-saetze-satzglieder-proben",
+        "deutsch-saetze-subjekt-objekte",
+        "deutsch-saetze-praepositionalgruppen",
+        "deutsch-saetze-haupt-nebensatz",
+        "deutsch-saetze-komma",
+        "deutsch-saetze-direkte-rede",
+        "deutsch-sprache-sprachsystem"
+      ]
+    },
+    {
+      "regionId": "german-letters-sounds",
+      "regionName_zh": "字母与读音",
+      "sector_zh": "句子与正字法",
+      "constellation": "Crv",
+      "constellation_zh": "乌鸦座",
+      "constellation_la": "Corvus",
+      "visibleAt47N": "full",
+      "lineStars": 5,
+      "unitCount": 5,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "deutsch-rechtschreibung"
+      ],
+      "units": [
+        "deutsch-rechtschreibung-buchstaben-abc",
+        "deutsch-rechtschreibung-silben",
+        "deutsch-rechtschreibung-lange-kurze-vokale",
+        "deutsch-rechtschreibung-s-ss",
+        "deutsch-rechtschreibung-aehnliche-laute"
+      ]
+    },
+    {
+      "regionId": "german-spelling-rules",
+      "regionName_zh": "书写规则",
+      "sector_zh": "句子与正字法",
+      "constellation": "Com",
+      "constellation_zh": "后发座",
+      "constellation_la": "Coma Berenices",
+      "visibleAt47N": "full",
+      "lineStars": 3,
+      "unitCount": 3,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "deutsch-rechtschreibung"
+      ],
+      "units": [
+        "deutsch-rechtschreibung-gross-klein",
+        "deutsch-rechtschreibung-das-dass",
+        "deutsch-rechtschreibung-getrennt-zusammen"
+      ]
+    },
+    {
+      "regionId": "german-reading",
+      "regionName_zh": "阅读理解",
+      "sector_zh": "阅读与文学",
+      "constellation": "Lib",
+      "constellation_zh": "天秤座",
+      "constellation_la": "Libra",
+      "visibleAt47N": "full",
+      "lineStars": 6,
+      "unitCount": 6,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "deutsch-texte"
+      ],
+      "units": [
+        "deutsch-texte-woerter-saetze-lesen",
+        "deutsch-texte-informationen",
+        "deutsch-texte-kernaussage",
+        "deutsch-texte-textsorten",
+        "deutsch-texte-deuten",
+        "deutsch-texte-argumentation"
+      ]
+    },
+    {
+      "regionId": "german-literature",
+      "regionName_zh": "文学与修辞",
+      "sector_zh": "阅读与文学",
+      "constellation": "Boo",
+      "constellation_zh": "牧夫座",
+      "constellation_la": "Bootes",
+      "visibleAt47N": "full",
+      "lineStars": 12,
+      "unitCount": 12,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "deutsch-literatur",
+        "deutsch-wortschatz"
+      ],
+      "units": [
+        "deutsch-literatur-erzaehlende-texte",
+        "deutsch-literatur-erzaehler",
+        "deutsch-literatur-erzaehltechnik",
+        "deutsch-literatur-gedichte",
+        "deutsch-literatur-lyrik-formen",
+        "deutsch-literatur-drama",
+        "deutsch-literatur-epochen-barock-klassik",
+        "deutsch-literatur-epochen-romantik-gegenwart",
+        "deutsch-literatur-antike-mythen",
+        "deutsch-wortschatz-redewendungen",
+        "deutsch-literatur-stilmittel",
+        "deutsch-literatur-rhetorik"
+      ]
+    },
+    {
+      "regionId": "german-vocabulary-language",
+      "regionName_zh": "词汇与语言",
+      "sector_zh": "词汇与语言",
+      "constellation": "Ser",
+      "constellation_zh": "巨蛇座",
+      "constellation_la": "Serpens",
+      "visibleAt47N": "full",
+      "lineStars": 6,
+      "unitCount": 6,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "deutsch-sprache",
+        "deutsch-wortschatz"
+      ],
+      "units": [
+        "deutsch-wortschatz-wortfelder",
+        "deutsch-wortschatz-ober-unterbegriffe",
+        "deutsch-wortschatz-fremdwoerter",
+        "deutsch-sprache-sprachvarietaeten",
+        "deutsch-sprache-kommunikation",
+        "deutsch-sprache-sprachwandel"
+      ]
+    }
+  ],
+  "physics": [
+    {
+      "regionId": "physics-motion-energy",
+      "regionName_zh": "运动、功与能",
+      "sector_zh": "力学",
+      "constellation": "Aql",
+      "constellation_zh": "天鹰座",
+      "constellation_la": "Aquila",
+      "visibleAt47N": "full",
+      "lineStars": 8,
+      "unitCount": 8,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "physik-mechanik",
+        "physik-praxis"
+      ],
+      "units": [
+        "physik-praxis-messen-energiesparen-steuern",
+        "physik-mechanik-bewegung-geschwindigkeit-und-beschleunigung",
+        "physik-mechanik-newtonsche-gesetze",
+        "physik-mechanik-freier-fall-und-wurfbewegungen",
+        "physik-mechanik-kreisbewegung-und-gravitation",
+        "physik-mechanik-arbeit-leistung-und-einfache-maschinen",
+        "physik-mechanik-mechanische-energie-und-energieerhaltung",
+        "physik-mechanik-impuls-und-stoesse"
+      ]
+    },
+    {
+      "regionId": "physics-forces",
+      "regionName_zh": "力与平衡",
+      "sector_zh": "力学",
+      "constellation": "Sge",
+      "constellation_zh": "天箭座",
+      "constellation_la": "Sagitta",
+      "visibleAt47N": "full",
+      "lineStars": 4,
+      "unitCount": 4,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "physik-mechanik"
+      ],
+      "units": [
+        "physik-mechanik-masse-dichte-und-gewichtskraft",
+        "physik-mechanik-kraefte-zusammensetzen-und-gleichgewicht",
+        "physik-mechanik-kraefte-elastische-kraft-und-reibung",
+        "physik-mechanik-druck-und-auftrieb"
+      ]
+    },
+    {
+      "regionId": "physics-heat",
+      "regionName_zh": "热与物质",
+      "sector_zh": "热学",
+      "constellation": "Sct",
+      "constellation_zh": "盾牌座",
+      "constellation_la": "Scutum",
+      "visibleAt47N": "full",
+      "lineStars": 4,
+      "unitCount": 4,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "physik-waerme"
+      ],
+      "units": [
+        "physik-waerme-teilchenmodell-temperatur-und-waerme",
+        "physik-waerme-aggregatzustaende-und-zustandsaenderungen",
+        "physik-waerme-thermodynamik-und-waermekraftmaschinen",
+        "physik-waerme-ideales-gas-und-kinetische-gastheorie"
+      ]
+    },
+    {
+      "regionId": "physics-waves-sound-light",
+      "regionName_zh": "振动、声与光",
+      "sector_zh": "波、声与光",
+      "constellation": "Lyr",
+      "constellation_zh": "天琴座",
+      "constellation_la": "Lyra",
+      "visibleAt47N": "full",
+      "lineStars": 6,
+      "unitCount": 6,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "physik-mechanik",
+        "physik-optik-akustik"
+      ],
+      "units": [
+        "physik-mechanik-mechanische-schwingungen",
+        "physik-mechanik-mechanische-wellen",
+        "physik-optik-akustik-schall-und-laerm",
+        "physik-optik-akustik-ausbreitung-reflexion-und-brechung-des-lichts",
+        "physik-optik-akustik-linsen-und-optische-geraete",
+        "physik-optik-akustik-wellenoptik"
+      ]
+    },
+    {
+      "regionId": "physics-circuits-magnetism",
+      "regionName_zh": "电路与电磁",
+      "sector_zh": "电与磁",
+      "constellation": "Cyg",
+      "constellation_zh": "天鹅座",
+      "constellation_la": "Cygnus",
+      "visibleAt47N": "full",
+      "lineStars": 9,
+      "unitCount": 9,
+      "spareStars": 0,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "physik-elektrizitaet"
+      ],
+      "units": [
+        "physik-elektrizitaet-ladung-strom-und-stromkreise",
+        "physik-elektrizitaet-widerstand-und-ohmsches-gesetz",
+        "physik-elektrizitaet-elektrische-energie-leistung-und-haushalt",
+        "physik-elektrizitaet-schaltungen-und-innenwiderstand-berechnen",
+        "physik-elektrizitaet-magnetfeld-und-elektromagnet",
+        "physik-elektrizitaet-kraefte-im-magnetfeld-und-elektromotor",
+        "physik-elektrizitaet-elektromagnetische-induktion",
+        "physik-elektrizitaet-wechselstrom-transformator-und-selbstinduktion",
+        "physik-elektrizitaet-elektromagnetische-wellen-und-nachrichtentechnik"
+      ]
+    },
+    {
+      "regionId": "physics-fields-modern",
+      "regionName_zh": "电场与近代物理",
+      "sector_zh": "电与磁",
+      "constellation": "Del",
+      "constellation_zh": "海豚座",
+      "constellation_la": "Delphinus",
+      "visibleAt47N": "full",
+      "lineStars": 5,
+      "unitCount": 4,
+      "spareStars": 1,
+      "borrowedStars": 0,
+      "fromTopics": [
+        "physik-elektrizitaet",
+        "physik-modern"
+      ],
+      "units": [
+        "physik-elektrizitaet-coulombsches-gesetz-und-elektrisches-feld",
+        "physik-elektrizitaet-potential-spannung-und-kondensator",
+        "physik-modern-kernphysik-und-energieversorgung",
+        "physik-modern-relativitaet-und-quantenphysik"
+      ]
+    }
+  ]
+}
