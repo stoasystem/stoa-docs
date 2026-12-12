@@ -111,7 +111,7 @@
 ## ADR-010: 欧盟处理的例外（修订 ADR-006）
 
 **Status:** Accepted  
-**Date:** 2026-10-28（2026-11-16 补充语音转写）  
+**Date:** 2026-10-28（2026-11-16 补充语音转写；2026-12-12 语音转写改到苏黎世）  
 **Context:** ADR-006 把所有资源部署在 eu-central-2（苏黎世），以符合 nDSG 的数据驻留要求。有两项服务做不到只在苏黎世处理：Bedrock 上的 Claude Sonnet 4.6 在 eu-central-2 不能单区调用，只能走推理配置；Amazon Rekognition 在 eu-central-2 不提供服务。2026-11-16 补充第三项：语音提问要把学生的录音转写成文字，eu-central-2 没有能听音频的模型。  
 **Decision:**
 - 存储不变：DynamoDB、S3、日志等所有持久数据只放在 eu-central-2。
@@ -121,6 +121,7 @@
   - 只发送录音本身和「原样转写、不翻译」的提示词，不带学生身份和对话内容。
   - 录音只在内存里处理：不写 S3、不写 DynamoDB、不进日志。
   - 前提：这个孩子的「允许语音提问」开关已由已关联的家长打开。开关默认关闭；关闭时不调用模型。
+  - 2026-12-12 修订（stoa-backend#732）：Voxtral 在 Bedrock 上 2027-03-30 停用，Bedrock 在欧洲没有别的能听音频的模型。语音转写改由 eu-central-2（苏黎世）的 Amazon Transcribe 流式转写处理（`StartStreamTranscriptionWebSocket`），录音不再离开瑞士，这一项随之不再是欧盟例外。只发送录音的 PCM 采样、编码与采样率和要分辨的语言，不带学生身份和对话内容，也没有提示词；上面「只在内存里处理」不变。后端设置 `voice_transcriber` 切到 `transcribe` 之前，爱尔兰的 Voxtral 仍在使用。Transcribe 受下面的 opt-out 策略约束（2026-12-12 读回：`stoa-ai-services-opt-out`，`default: optOut`，挂在 Root）。
 - 不得使用 `global.` 推理配置，也不得使用欧盟/EEA 以外的区域；要放开，须另立 ADR。
 - 前提：AWS Organizations 的 AI services opt-out 策略对所有服务生效，Bedrock 账户的 `data_retention_mode` 为 `none`（stoa-backend#153）。
 - 更换模型或推理配置时，从 eu-central-2 调 `GetInferenceProfile` 核对目标区域列表。
